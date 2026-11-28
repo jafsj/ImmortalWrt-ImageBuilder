@@ -191,3 +191,6 @@
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-wifischedule-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-xinetd-zh-cn"
 #CUSTOM_PACKAGES="$CUSTOM_PACKAGES luci-i18n-xlnetacc-zh-cn"
+# ===== USB 网络共享（随身 WiFi / 手机 USB 共享）=====
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES kmod-usb-net-cdc-ether kmod-usb-net-rndis kmod-usb-net-cdc-ncm"
+CUSTOM_PACKAGES="$CUSTOM_PACKAGES usbutils"
